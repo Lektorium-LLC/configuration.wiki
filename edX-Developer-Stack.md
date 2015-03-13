@@ -1,3 +1,32 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Pre-Requisites](#pre-requisites)
+- [Installing the edX Developer Stack](#installing-the-edx-developer-stack)
+- [Using the edX devstack](#using-the-edx-devstack)
+  - [LMS Workflow](#lms-workflow)
+  - [Studio Workflow](#studio-workflow)
+  - [Forum Workflow](#forum-workflow)
+  - [Developing on devstack](#developing-on-devstack)
+  - [Running LMS/Studio Tests](#running-lmsstudio-tests)
+  - [Updating Application Versions](#updating-application-versions)
+  - [Logs](#logs)
+- [Troubleshooting / Issues / Workarounds](#troubleshooting--issues--workarounds)
+  - [Provisioning Issues](#provisioning-issues)
+      - [freetype](#freetype)
+      - [edx-platform checkout failure](#edx-platform-checkout-failure)
+  - [VirtualBox 4.3.10 NFS Mounts](#virtualbox-4310-nfs-mounts)
+  - [General tips](#general-tips)
+  - [Signing up a new user (activation message problems):](#signing-up-a-new-user-activation-message-problems)
+  - [Forums / Ruby Issues:](#forums--ruby-issues)
+  - [Running Tests is Broken, aka Insecure String Pickle](#running-tests-is-broken-aka-insecure-string-pickle)
+  - [Ubuntu:](#ubuntu)
+  - [Windows](#windows)
+  - [Mac OS X](#mac-os-x)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 The edX *devstack* is a Vagrant instance designed for local development.  The instance:
 
 * Uses the same system requirements as production.  This allows developers to discover and fix system configuration issues early in development.
