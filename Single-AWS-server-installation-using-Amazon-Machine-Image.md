@@ -31,7 +31,11 @@ These are installation instructions for the [edX Full Stack](https://github.com/
 
 If you see a 500 error with a message like so "THERE HAS BEEN A 500 ERROR ON THE YOUR PLATFORM NAME HERE SERVERS", do the following (https://groups.google.com/forum/#!topic/openedx-ops/u3Z7ybwDxaY)
 
+migrate lms:
 `cd /edx/app/edxapp/edx-platform && sudo -u www-data /edx/bin/python.edxapp ./manage.py lms syncdb --migrate --settings aws`
+
+migrate cms:
+`cd /edx/app/edxapp/edx-platform && sudo -u www-data /edx/bin/python.edxapp ./manage.py cms syncdb --migrate --settings aws`
 
 *Once the server is launched see [edX-Managing-the-Full-Stack](https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack) for how to manage and update the server once it is running*
 
