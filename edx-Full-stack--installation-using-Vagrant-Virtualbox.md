@@ -23,10 +23,10 @@ Once the VM is running, you can access the LMS and Studio at these URLS:
 
 The latest version of fullstack has the demo course pre-loaded and dummy accounts, you can log in to the website as:
 
- staff@example.com / edx
- verified@example.com / edx
- audit@example.com / edx
- honor@example.com / edx
+ * staff@example.com / edx
+ * verified@example.com / edx
+ * audit@example.com / edx
+ * honor@example.com / edx
 
 
 *See [edX-Managing-the-Full-Stack](https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack) for how to manage and update the server once it is running*
