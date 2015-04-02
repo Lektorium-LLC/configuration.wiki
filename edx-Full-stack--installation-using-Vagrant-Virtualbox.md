@@ -21,8 +21,12 @@ Once the VM is running, you can access the LMS and Studio at these URLS:
 * LMS: http://192.168.33.10/
 * Studio: http://192.168.33.10:18010/
 
-The basic auth user and password are both set to "edx"
+The latest version of fullstack has the demo course pre-loaded and dummy accounts, you can log in to the website as:
 
-The default login is user: staff@example.com password: edx
+ staff@example.com / edx
+ verified@example.com / edx
+ audit@example.com / edx
+ honor@example.com / edx
+
 
 *See [edX-Managing-the-Full-Stack](https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack) for how to manage and update the server once it is running*
