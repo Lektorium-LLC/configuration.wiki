@@ -28,5 +28,4 @@ The latest version of fullstack has the demo course pre-loaded and dummy account
  * audit@example.com / edx
  * honor@example.com / edx
 
-
 *See [edX-Managing-the-Full-Stack](https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack) for how to manage and update the server once it is running*
