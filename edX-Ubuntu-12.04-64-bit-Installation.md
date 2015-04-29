@@ -52,7 +52,8 @@ wget https://raw.githubusercontent.com/edx/configuration/master/util/install/vag
    If you want to install a [named release](https://github.com/edx/configuration/wiki/Named-Releases), such as Birch, just set the `OPENEDX_RELEASE` variable before running the script. For example:
 
    ```
-OPENEDX_RELEASE=named-release/birch wget https://raw.githubusercontent.com/edx/configuration/master/util/install/vagrant.sh -O - | bash
+export OPENEDX_RELEASE=named-release/birch
+wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/vagrant.sh -O - | bash
    ```
 
 * Manual installation (does what the script does)
