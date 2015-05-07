@@ -14,8 +14,9 @@ _login to the server and change to the `/edx/app/edxapp/edx-platform` directory 
 * **set user to staff** - `sudo -u www-data /edx/bin/python.edxapp ./manage.py lms --settings aws set_staff user@example.com`
 * **launch the django shell** - `sudo -u www-data /edx/bin/python.edxapp ./manage.py lms --settings aws shell`
 * **create superuser (with profile)** -
+  Replace "user@example.com" with the email address you want to use, and replace "user" with the first part of the email address that you used. So for example, if you use "staff+87@yourdomain.com" for the email address, the username will be "staff+87".
   ```
-  sudo -u www-data /edx/bin/python.edxapp ./manage.py lms --settings aws create_user -e user@example.com
+  sudo -u www-data /edx/bin/python.edxapp ./manage.py lms --settings aws create_user -s -p edx -e user@example.com
   sudo -u www-data /edx/bin/python.edxapp ./manage.py lms --settings aws changepassword user
   sudo -u www-data /edx/bin/python.edxapp ./manage.py lms --settings aws shell
 
