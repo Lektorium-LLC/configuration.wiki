@@ -1,8 +1,8 @@
 ***IMPORTANT NOTE:*** If using a proxy base network you need to complete the following steps:
 
-* Add the proxy setting to the /etc/enviroment file
+* Add the proxy setting to the /etc/environment file
 ```
-sudo vi /etc/enviroment
+sudo vi /etc/environment
 ```
 
 * Add the following lines, remember to change proxy.local.com for your url and PORT for the port used:
