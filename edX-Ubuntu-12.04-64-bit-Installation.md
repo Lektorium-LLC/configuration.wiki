@@ -1,4 +1,6 @@
 This page describes how to install the [edX Full Stack](https://github.com/edx/configuration/wiki/edX-Full-Stack) on a single Ubuntu 12.04 64-bit server from scratch. For other Full Stack installation instructions, see [here](https://github.com/edx/configuration/wiki/edX-Full-Stack).
+
+### ERROR
 An edit is needed now that 
 sudo pip install --upgrade pip
 Actually removes pip and installes pip2 causeing all future pip commands to fail. !!!!!!!!!!!
