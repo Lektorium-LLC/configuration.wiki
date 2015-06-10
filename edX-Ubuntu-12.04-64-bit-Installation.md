@@ -5,6 +5,9 @@ An edit is needed now that
 sudo pip install --upgrade pip
 Actually removes pip and installes pip2 causeing all future pip commands to fail. !!!!!!!!!!!
 
+
+Manual installation also out of date, git clone -b changed and env vars not set. ref [issue 2036](https://github.com/edx/configuration/issues/2036) 
+
 ### Hardware requirements
 
 
