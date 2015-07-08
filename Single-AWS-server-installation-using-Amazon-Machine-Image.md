@@ -15,16 +15,23 @@ These are installation instructions for the [edX Full Stack](https://github.com/
 * And update the codebase by issuing a `sudo /edx/bin/update configuration release` and then a `sudo /edx/bin/update edx-platform release`. if you get 'unable to resolve host {whateverip}' error, in /etc/hosts file, add
 
   `127.0.1.1 {whateverip}`
-* If you see an error in the "edx-platform release" do the following and rerun (https://groups.google.com/forum/#!topic/edx-code/Hthq-KBc8K4)
+* If you see an error in the "edx-platform release" command that reads: "Failed to download remote objects and refs" do the following and rerun: (Source: https://groups.google.com/forum/#!topic/edx-code/Hthq-KBc8K4)
+  
+  `cd /edx/app/edxapp/edx-platform`
 
-`cd /edx/app/edxapp/edx-platform`
+  `sudo -u edxapp git remote prune origin`
 
-`sudo -u edxapp git remote prune origin`
+* If you see an error in the "edx-platform release" command that reads: "Using cached dm.xmlsec.binding-1.3.2.tar.gz
+    Error: cannot get XMLSec1 pre-processor and compiler flags; do you have the `libxmlsec1` development package installed?" [possibly related to M2Crypto disappearing from github?] do the following and rerun:
+  
+  `sudo apt-get install libxmlsec1-dev`
+
+  `sudo apt-get install swig`
 
 * Once the update is complete, you can connect to the LMS on **port 80** and Studio on **port 18010**
 * If you see a 502 error, try running the mongo ansible role again (see https://groups.google.com/forum/#!topic/edx-code/ICe6MRFeiXg)
 
-`cd /edx/app/edx_ansible/edx_ansible/playbooks && sudo /edx/app/edx_ansible/venvs/edx_ansible/bin/ansible-playbook -i localhost, -c local run_role.yml -e 'role=mongo' -e 'mongo_create_users=True'`
+  `cd /edx/app/edx_ansible/edx_ansible/playbooks && sudo /edx/app/edx_ansible/venvs/edx_ansible/bin/ansible-playbook -i localhost, -c local run_role.yml -e 'role=mongo' -e 'mongo_create_users=True'`
 
 * Basic auth for the site is username: edx password: edx
 * The default login is user: staff@example.com password: edx
