@@ -25,7 +25,12 @@ proxy_set_header SSL_CLIENT_S_DN $ssl_client_s_dn;
 That should cause authentication to automatically occur in studio and lms whenever a protected page is accessed.  An additional feature flag, `AUTH_USE_CERTIFICATES_IMMEDIATE_SIGNUP` if set to true will also enable automatic registration to occur for user's so they won't even have to fill out profile information.
 
 ## Shibboleth
-The Shibboleth setup is somewhat more complex than the other methods on this page, mainly because Shibboleth runs as an Apache module.  At Stanford, our OpenEdX hosting stack actually includes BOTH nginx and Apache--with Apache running solely to provide Shibboleth support (through mod_shib for authentication and mod_wsgi to run a bit of edx-platform python code, to login and register the user).  Here's a general step-by-step guide to how we set up shib access.  Some of the steps might be kind of broad and require some debugging on your own.
+As of the upcoming Cypress release, edX Platform includes built-in support for Shibboleth. Unlike the legacy Shibboleth support, no external software is required (i.e. no need for Apache or Shibboleth SP).
+
+If you are using the development version of edX or a Cypress release candidate, you can get instructions for configuring Shibboleth support [on the Confluence wiki](https://openedx.atlassian.net/wiki/display/OpenOPS/New+Shibboleth+Configuration).
+
+## Shibboleth (Legacy Method)
+The legacy Shibboleth setup is somewhat more complex than the other methods on this page, mainly because Shibboleth runs as an Apache module.  At Stanford, our OpenEdX hosting stack actually includes BOTH nginx and Apache--with Apache running solely to provide Shibboleth support (through mod_shib for authentication and mod_wsgi to run a bit of edx-platform python code, to login and register the user).  Here's a general step-by-step guide to how we set up shib access.  Some of the steps might be kind of broad and require some debugging on your own.
 
 A lot of this setup is a part of the edx/configuration repo already.
 If you look at Stanford's [production app server playbook](https://github.com/edx/configuration/blob/master/playbooks/edx-west/prod-app.yml), you'll see the roles for apache and shibboleth are part of our standard app server install, and all we do is configure the vars at https://github.com/edx/configuration/blob/master/playbooks/roles/shibboleth/defaults/main.yml.
