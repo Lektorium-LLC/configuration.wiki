@@ -64,6 +64,13 @@ export OPENEDX_RELEASE=named-release/birch
 wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/vagrant.sh -O - | bash
    ```
 
+or
+
+```
+export OPENEDX_RELEASE=named-release/cypress.rc
+wget https://github.com/edx/configuration/blob/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
+```
+
 * Manual installation (does what the script does)
 
     Perform the steps below
@@ -125,4 +132,3 @@ sudo ansible-playbook -c local --limit "localhost:127.0.0.1" ../edx_sandbox.yml 
 ```
 
 *See [edX-Managing-the-Full-Stack](https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack) for how to manage and update the server once it is running*
-
