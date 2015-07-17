@@ -66,10 +66,10 @@ wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/i
 
 or
 
-```
-export OPENEDX_RELEASE=named-release/cypress.rc
-wget https://github.com/edx/configuration/blob/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
-```
+    ```
+    export OPENEDX_RELEASE=named-release/cypress.rc
+    wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
+    ```
 
 * Manual installation (does what the script does)
 
