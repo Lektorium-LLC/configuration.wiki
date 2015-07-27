@@ -80,7 +80,7 @@ You will still need to compile static assets of they change
 
 ## See what services are running
 
-`sudo /edx/bin/supervisorctl -c /edx/etc/supervisord.conf status`
+`sudo /edx/bin/supervisorctl status`
 
 you should see something like the following:
 ```
