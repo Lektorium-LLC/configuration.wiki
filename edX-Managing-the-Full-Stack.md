@@ -65,7 +65,7 @@ See `help` and `help <cmd>` for more information!
 
 * Shutdown the lms and cms (and optionally the workers)
 ```
-sudo /edx/bin/supervisorctl -c /edx/etc/supervisord.conf
+sudo /edx/bin/supervisorctl
 > stop edxapp: edxapp_worker:
 ```
 * Launch the lms using the debug server
@@ -176,7 +176,7 @@ NGINX configurations are located in `/edx/app/nginx/sites-enabled`
 
 Check to see if the lms/cms is running
 
-* `sudo /edx/bin/supervisorctl -c /edx/etc/supervisord.conf status edxapp:`
+* `sudo /edx/bin/supervisorctl status edxapp:`
 
 
 If you are still unable to connect to the LMS run the following commands:
@@ -190,7 +190,7 @@ If you are still unable to connect to the LMS run the following commands:
 * `sudo service supervisor.devpi start`
 * stop everything except the LMS and CMS
 ```
-sudo /edx/bin/supervisorctl -c /edx/etc/supervisord.conf stop discern discern_celery \
+sudo /edx/bin/supervisorctl stop discern discern_celery \
   forum ora ora_celery xqueue xqueue_consumer xserver edxapp_worker:
 ```
 * `sudo tail -f /edx/var/log/{lms,cms,nginx}/*log`
