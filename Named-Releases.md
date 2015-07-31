@@ -9,7 +9,7 @@ mkdir devstack
 cd devstack
 curl -L https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/devstack/Vagrantfile > Vagrantfile
 vagrant plugin install vagrant-vbguest
-export OPENEDX_RELEASE="named-release/birch"
+export OPENEDX_RELEASE="named-release/birch.1"
 vagrant up
 ```
 
