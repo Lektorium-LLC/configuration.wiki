@@ -61,7 +61,7 @@ wget https://raw.githubusercontent.com/edx/configuration/master/util/install/san
 
    ```
 export OPENEDX_RELEASE=named-release/birch.2
-wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/vagrant.sh -O - | bash
+wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
    ```
 
    or
