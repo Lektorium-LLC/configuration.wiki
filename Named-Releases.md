@@ -2,18 +2,18 @@ The Open edX codebase changes rapidly. When people deploy new instances from the
 
 Developer Stack and Full Stack
 ====================================
-The Open edX [Developer Stack](https://github.com/edx/configuration/wiki/edX-Developer-Stack) ("devstack") and [Full Stack](https://github.com/edx/configuration/wiki/edX-Full-Stack) ("fullstack") both support named releases. To bring up a devstack or fullstack installation that uses a named release instead of the latest version of the codebase, simply set the `OPENEDX_RELEASE` environment variable to the named release that you want before running `vagrant up`. For example, to bring up a devstack using the Birch release, simply follow these instructions:
+The Open edX [Developer Stack](https://github.com/edx/configuration/wiki/edX-Developer-Stack) ("devstack") and [Full Stack](https://github.com/edx/configuration/wiki/edX-Full-Stack) ("fullstack") both support named releases. To bring up a devstack or fullstack installation that uses a named release instead of the latest version of the codebase, simply set the `OPENEDX_RELEASE` environment variable to the named release that you want before running `vagrant up`. For example, to bring up a devstack using the Birch.2 release, simply follow these instructions:
 
 ```
 mkdir devstack
 cd devstack
 curl -L https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/devstack/Vagrantfile > Vagrantfile
 vagrant plugin install vagrant-vbguest
-export OPENEDX_RELEASE="named-release/birch.1"
+export OPENEDX_RELEASE="named-release/birch.2"
 vagrant up
 ```
 
-You'll notice that the only difference to the [standard devstack installation instructions](https://github.com/edx/configuration/wiki/edX-Developer-Stack#installing-the-edx-developer-stack) is the addition of the line `export OPENEDX_RELEASE="named-release/birch"`. This line tells vagrant to check out the `named-release/birch` tag of the various different Open edX repositories before setting up the system.
+You'll notice that the only difference to the [standard devstack installation instructions](https://github.com/edx/configuration/wiki/edX-Developer-Stack#installing-the-edx-developer-stack) is the addition of the line `export OPENEDX_RELEASE="named-release/birch.2"`. This line tells vagrant to check out the `named-release/birch.2` tag of the various different Open edX repositories before setting up the system.
 
 Roll Your Own
 =============
