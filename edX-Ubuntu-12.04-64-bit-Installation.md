@@ -115,7 +115,7 @@ Some parts of Open edX are outdated. If you see a message suggesting that you up
 * Ubuntu may alert you that a newer version of Ubuntu available when you SSH in to your server, and may suggest that you run `do-release-upgrade` to upgrade to that newer version. **Don't do it.**
 * Pip may alert you that there is a newer version of pip available, and may suggest that you run `pip install --upgrade pip` to install it. **Don't do it.**
 
-If you want to arbitrarily upgrade software in Open edX, _things will break_. Instead, you should submit a pull request to change the line in the Open edX project where that specific version of the software is defined. All pull requests need to be reviewed before they can be merged, and part of the review process will consist of testing Open edX with the updated software, identifying any breakages, and fixing them as part of the pull request.
+If you arbitrarily upgrade software in Open edX, _things will break_. Instead, you should submit a pull request to change the line in the Open edX project where that specific version of the software is defined. All pull requests need to be reviewed before they can be merged, and part of the review process will consist of testing Open edX with the updated software, identifying any breakages, and fixing them as part of the pull request.
 
 
 #### Overriding default web ports
