@@ -108,7 +108,7 @@ After installation connect your web browser to the following ports:
 * LMS - 80
 * Studio - 18010
 
-#### Bad Suggestions
+#### Bad Suggestions (Arbitrary Upgrades)
 
 Some parts of Open edX are outdated. If you see a message suggesting that you update something manually, **don't do it** -- Open edX is probably relying on the outdated software remaining at that older version. Specifically:
 
