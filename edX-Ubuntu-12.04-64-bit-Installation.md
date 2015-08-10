@@ -1,15 +1,6 @@
 This page describes how to install the [edX Full Stack](https://github.com/edx/configuration/wiki/edX-Full-Stack) on a single Ubuntu 12.04 64-bit server from scratch. For other Full Stack installation instructions, see [here](https://github.com/edx/configuration/wiki/edX-Full-Stack).
 
-### ERROR
-An edit is needed now that 
-sudo pip install --upgrade pip
-Actually removes pip and installes pip2 causeing all future pip commands to fail. !!!!!!!!!!!
-
-
-Manual installation also out of date, git clone -b changed and env vars not set. ref [issue 2036](https://github.com/edx/configuration/issues/2036) 
-
 ### Hardware requirements
-
 
 The following server requirements will be fine for supporting hundreds of registered students on a single server.
 
@@ -116,6 +107,15 @@ After installation connect your web browser to the following ports:
 
 * LMS - 80
 * Studio - 18010
+
+#### Bad Suggestions
+
+Some parts of Open edX are outdated. If you see a message suggesting that you update something manually, **don't do it** -- Open edX is probably relying on the outdated software remaining at that older version. Specifically:
+
+* Ubuntu may alert you that a newer version of Ubuntu available when you SSH in to your server, and may suggest that you run `do-release-upgrade` to upgrade to that newer version. **Don't do it.**
+* Pip may alert you that there is a newer version of pip available, and may suggest that you run `pip install --upgrade pip` to install it. **Don't do it.**
+
+If you want to arbitrarily upgrade software in Open edX, _things will break_. Instead, you should submit a pull request to change the line in the Open edX project where that specific version of the software is defined. All pull requests need to be reviewed before they can be merged, and part of the review process will consist of testing Open edX with the updated software, identifying any breakages, and fixing them as part of the pull request.
 
 
 #### Overriding default web ports
