@@ -68,7 +68,7 @@ Before installing and using the edX Developer Stack, you should:
     * Note: The first time you create the virtual machine (VM) instance, Vagrant will download the base box, which is about 4GB.
 If you destroy and recreate the VM, Vagrant will re-use the box it downloaded.
 
-    * The base box can also be downloaded using [Torrent](https://s3.amazonaws.com/edx-static/vagrant-images/20141118-lavash-devstack.box?torrent). Once downloaded, you can add the box using 'vagrant box add (box-name) (path-to-box-file)'.
+    * The base box can also be downloaded using [Torrent](https://s3.amazonaws.com/edx-static/vagrant-images/cypress-rc4-devstack.box?torrent). Once downloaded, you can add the box using 'vagrant box add (box-name) (path-to-box-file)'.
 
     * After the VM is booted up, it mounts the shared folders so they can be accessed by both your host system and the virtual system. When it gets to this point it may ask for your password on the host system.
 
