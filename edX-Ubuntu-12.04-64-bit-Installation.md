@@ -48,18 +48,11 @@ sudo reboot
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
     ```
 
-   If you want to install a [named release](https://github.com/edx/configuration/wiki/Named-Releases), such as Birch, just set the `OPENEDX_RELEASE` variable before running the script. For example:
+   If you want to install an [Open edX release](https://openedx.atlassian.net/wiki/display/DOC/Open+edX+Releases), such as Cypress, just set the `OPENEDX_RELEASE` variable before running the script. For example:
 
    ```
-export OPENEDX_RELEASE=named-release/birch.2
+export OPENEDX_RELEASE=named-release/cypress
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
-   ```
-
-   or
-
-   ```
-export OPENEDX_RELEASE=named-release/cypress.rc
-wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
    ```
 
 * Manual installation (does what the script does)
