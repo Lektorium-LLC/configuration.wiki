@@ -342,6 +342,23 @@ vagrant ssh -c 'sudo ln -s /opt/VBoxGuestAdditions-4.3.10/lib/VBoxGuestAdditions
 vagrant reload
     ```
 
+* If you try to reinstall devstack you might come upon this error:
+    ```
+    NFS is reporting that your exports file is invalid. Vagrant does
+    this check before making any changes to the file. Please correct
+    the issues below and execute "vagrant reload":
+    ```
+that is because there are entries already in your `/etc/exports` file. To fix this issue, delete the block of the devstack that you're reinstalling within your `/etc/exports` file. An export block for devstack looks like this:
+    ```
+    # VAGRANT-BEGIN: 502 xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+    "/Users/user/path/to/devstack/cs_comments_service" 192.168.33.10 -alldirs -mapall=502:20
+    "/Users/user/path/to/devstack/edx-platform" 192.168.33.10 -alldirs -mapall=502:20
+    "/Users/user/path/to/devstack/ora" 192.168.33.10 -alldirs -mapall=502:20
+    "/Users/user/path/to/devstack/themes" 192.168.33.10 -alldirs -mapall=502:20
+    # VAGRANT-END: 502 xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+    ```
+You can have a few this is you installed more devstacks, make sure you delete the right one.
+
 ## General tips
 
 * If you want to build an edX devstack environment from a base precise64 image, you can do the following
