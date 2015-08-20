@@ -41,7 +41,6 @@ The *devstack* configuration has the following components:
 * LMS (student facing website)
 * Studio (course authoring)
 * Forums / elasticsearch / ruby (discussion forums)
-* ORA (Open Response Assessor)
 
 *For comparison, look at the [Full Stack](https://github.com/edx/configuration/wiki/edX-Full-Stack) page.*
 
