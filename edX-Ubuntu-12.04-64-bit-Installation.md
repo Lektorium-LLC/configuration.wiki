@@ -52,7 +52,7 @@ wget https://raw.githubusercontent.com/edx/configuration/master/util/install/san
 
    ```
 export OPENEDX_RELEASE=named-release/cypress
-wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
+wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
    ```
 
 * Manual installation (does what the script does)
