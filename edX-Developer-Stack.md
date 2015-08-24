@@ -115,7 +115,7 @@ If you destroy and recreate the VM, Vagrant will re-use the box it downloaded.
 * Bring up the VM and log into it: `vagrant up`, `vagrant ssh`
 * Within the VM instance, switch to the edxapp account: `sudo su edxapp`
 * This will source the edxapp environment (`/edx/app/edxapp/edxapp_env`) so that the venv python and rbenv ruby are in your search path.  
-* It will also set the current working directory to the edx-platform repository (`/edx/app/edxapp/edx-platform`).  If you get an error: Unknown task: devstack, the working directory has not been updated properly, simply cd to /edx/app/edxapp/edx-platform and re-run the command.
+* It will also set the current working directory to the edx-platform repository (`/edx/app/edxapp/edx-platform`).  If you get an error: Unknown task: devstack, the working directory has not been updated properly, simply do `cd /edx/app/edxapp/edx-platform` and re-run the command.
 
 If you are running the developer stack with the standard environment file, `lms/envs/devstack.py`, then you can use this command:
 ```
