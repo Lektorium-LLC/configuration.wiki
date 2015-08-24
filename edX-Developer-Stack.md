@@ -283,7 +283,7 @@ vagrant reload --provision
 
 #### edx-platform checkout failure
 
-Sometimes there's a failure to checkout the edx-platform repo (as shown below). This can occur if the edx-platform repository is already checked out on your machine and the git URL for the origin remote is set to an SSH URL (e.g. git@github.com:edx/edx-platform.git) instead of HTTPS e.g. https://github.com/edx/edx-platform.git).
+Sometimes there's a failure to checkout the edx-platform repo (as shown below). This can occur if the edx-platform repository is already checked out on your machine and the git URL for the origin remote is set to an SSH URL (e.g. `git@github.com:edx/edx-platform.git`) instead of HTTPS e.g. `https://github.com/edx/edx-platform.git`).
 
 SSH keys are not installed on the Vagrant box so SSH remotes will not work. Use an HTTPS remote instead to resolve this issue. This can be set by using `git remote set-url origin <https url>` as the edxapp user.
 ```
