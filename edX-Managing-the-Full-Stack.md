@@ -162,6 +162,15 @@ To compile javascript and css outside of the update script run the following com
 * `paver update_assets cms --settings=aws`
 * `paver update_assets lms --settings=aws`
 
+## Generating dummy translations
+
+To generate dummy translation strings for i18n and right-to-left testing:
+
+* `sudo -H -u edxapp bash`
+* `source /edx/app/edxapp/edxapp_env`
+* `cd /edx/app/edxapp/edx-platform`
+* `paver i18n_dummy`
+
 # Troubleshooting
 ## Unable to connect to the LMS
 
