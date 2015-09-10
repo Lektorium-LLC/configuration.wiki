@@ -163,6 +163,10 @@ To compile javascript and css outside of the update script run the following com
 * `paver update_assets cms --settings=aws`
 * `paver update_assets lms --settings=aws`
 
+Suggest issuing the following to debug issues with r.js optimizer issues
+* `python manage.py cms --settings=aws collectstatic --noinput`
+* `python manage.py lms --settings=aws collectstatic --noinput`
+
 ## Generating dummy translations
 
 To generate dummy translation strings for i18n and right-to-left testing:
