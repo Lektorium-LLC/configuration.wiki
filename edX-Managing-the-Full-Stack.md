@@ -56,6 +56,7 @@ _login to the server and change to the `/edx/app/edxapp/edx-platform` directory 
   ```
 
 * **delete course** - `sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=aws delete_course Organization/CourseNumber/CourseRun commit`
+** delete course in Cypress version ** - `sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=aws delete_course course-v1:Organization+CourseNumber+CourseRun commit`
 
 (it is possible that you would need the aws setting even if not on AWS)
 
