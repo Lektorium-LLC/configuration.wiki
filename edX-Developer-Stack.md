@@ -144,14 +144,6 @@ paver devstack --fast lms
   ```
   you will need to run `exit` to switch context back to the Vagrant super user. For more info, see [this thread](https://groups.google.com/forum/m/#!searchin/edx-code/auth$20fails/edx-code/esHKA2Zs2lY).
 
-If that doesn't work, try this:
-
-```
-sudo rm /edx/var/mongo/mongodb/mongod.lock
-sudo -u mongodb mongod --dbpath /edx/var/mongo/mongodb --repair --repairpath /edx/var/mongo/mongodb
-sudo start mongod
-```
-
 Open a browser on your host machine and navigate to [http://localhost:8000/](http://localhost:8000/) to load the LMS.  (Vagrant will forward port 8000 to the LMS server running in the VM.)
 
 The latest version of devstack has the demo course pre-loaded and dummy accounts, you can log in to the website as:
