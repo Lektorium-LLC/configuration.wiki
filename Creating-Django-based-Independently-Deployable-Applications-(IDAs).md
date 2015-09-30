@@ -20,7 +20,9 @@ For a complete example of this configuration, see the [commit that created the p
 # Devstack
 Adding the new role to the devstack requires updating a couple items:
 
-1. Add the new role to `Vagrantfile`.
+1. Add the new role to the **base** `Vagrantfile`.
 2. Add the mounted directories for the new service to the `vagrant-devstack.yml` playbook.
+
+Once these changes are made you can test them by creating a new devstack box from the base Vagrantfile. Note that you will need to do this from the directory where the file is located (`configuration/vagrant/base`). After your changes are tested, reviewed, and merged, coordinate with DevOps to release a new base box and move your changes to the **release** Vagrantfile.
 
 An example of the changes made for the programs service can be seen in [edx/configuration#2320](https://github.com/edx/configuration/pull/2320).
