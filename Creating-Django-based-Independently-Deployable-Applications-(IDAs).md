@@ -26,3 +26,13 @@ Adding the new role to the devstack requires updating a couple items:
 Once these changes are made you can test them by creating a new devstack box from the base Vagrantfile. Note that you will need to do this from the directory where the file is located (`configuration/vagrant/base`). After your changes are tested, reviewed, and merged, coordinate with DevOps to release a new base box and move your changes to the **release** Vagrantfile.
 
 An example of the changes made for the programs service can be seen in [edx/configuration#2320](https://github.com/edx/configuration/pull/2320).
+
+# Sandboxes
+Similar to devstack, adding the new role to a sandbox requires updating a couple items:
+
+1. Add the role to `playbooks/edx-east/edx_continuous_integration.yml`.
+2. Add the role, and set the IDA's `URL_ROOT` and `SOCIAL_AUTH_REDIRECT_IS_HTTPS` variables in `util/jenkins/ansible-provision.sh`.
+
+These changes can be tested by provisioning a sandbox as you would normally, but changing the configuration_version to your branch with these changes. *Make sure you test with server_type set to both full_edx_installation and full_edx_installtion_from_scratch.* Once your changes are tested, reviewed, and merged, coordinate with DevOps to create a new base AMI.
+
+An example of the changes made for the programs service can be seen in [edx/configuration#2321](https://github.com/edx/configuration/pull/2321).
