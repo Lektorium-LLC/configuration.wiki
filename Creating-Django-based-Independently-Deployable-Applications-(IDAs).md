@@ -6,11 +6,21 @@ A new IDA role can be created by running the command below. Remember to replace 
 ansible-playbook playbooks/create_django_ida.yml -i "localhost," -c local -e role_name=<role-name>
 ```
 
+## Completing Role Creation
 The template will generate the bulk of the role, but there are still a few items that must be manually set (e.g. port numbers). Search the new role directory for `TODO` statements to find these.
 
-# Devstack
-Adding the new role to the devstack requires updating a few items:
+Additionally, a few dependent roles must be updated if your IDA requires specific functionality.
 
-* Vagrantfile
-* vagrant-devstack playbook
-* 
+* OAuth 2.0/OpenID Connect (OIDC) support requires updating the `oauth_client_setup` role and playbook to create an OAuth client for your IDA.
+* Database support requires updating `edx_local` to create a database and user.
+* Devstack/sandbox support requires updating `localdev` to to create a service user.
+
+For a complete example of this configuration, see the [commit that created the programs service configuration](https://github.com/edx/configuration/commit/7c49b8f81d11b71013115c376d1ef7082f3fba48).
+
+# Devstack
+Adding the new role to the devstack requires updating a couple items:
+
+1. Add the new role to `Vagrantfile`.
+2. Add the mounted directories for the new service to the `vagrant-devstack.yml` playbook.
+
+An example of the changes made for the programs service can be seen in [edx/configuration#2320](https://github.com/edx/configuration/pull/2320).
