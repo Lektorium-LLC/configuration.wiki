@@ -465,6 +465,28 @@ sudo su edxapp
 ./manage.py cms syncdb --migrate --settings=devstack
 ```
 
+## FactoryError on oAuthTests:
+
+If you are seeing the following error when running your python tests, you will need to force an upgrade on one of the dependencies: 
+```
+FactoryError: Cannot generate instances of abstract factory ClientFactory; Ensure ClientFactory.Meta.model is set and ClientFactory.Meta.abstract is either not set or False.
+```
+If you want to verify that you have this edx-oauth2-provider issue, you can use the following:
+```
+sudo su edxapp
+~/edx-platform$ cat ~/edx-platform/requirements/edx/github.txt | grep "edx-oauth2-provider"
+# Should display 0.5.7 or greater if this is your issue.  This is the dependency you want.
+pip freeze | grep “edx-oauth2-provider"
+# Should display 0.5.1.  This is the dependency you have.
+```
+To fix (still as edxapp user):
+```
+# force uninstall of bad dependency
+pip uninstall edx-oauth2-provider
+# run previously failing test that will install updated dependency and now pass
+paver test_system -t lms/djangoapps/oauth2_handler/tests.py:UserInfoTest.test_request_staff_courses_with_claims
+```
+
 ## Forums / Ruby Issues:
 
 * Bundler::GemNotFound on ruby startup
