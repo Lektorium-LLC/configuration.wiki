@@ -63,12 +63,25 @@ Before installing and using the edX Developer Stack, you should:
         vagrant plugin install vagrant-vbguest
         vagrant up
 
-    * Note: The first time you create the virtual machine (VM) instance, Vagrant will download the base box, which is about 4GB.
-If you destroy and recreate the VM, Vagrant will re-use the box it downloaded.
+    * The first time you create the virtual machine (VM) instance, Vagrant will download the base box, which is about 4GB. If you destroy and recreate the VM, Vagrant will re-use the box it downloaded.
 
-    * The base box can also be downloaded using [Torrent](https://s3.amazonaws.com/edx-static/vagrant-images/cypress-devstack.box?torrent). Once downloaded, you can add the box using 'vagrant box add (box-name) (path-to-box-file)'.
+    * Alternatively, the base box can also be downloaded using [Torrent](https://s3.amazonaws.com/edx-static/vagrant-images/cypress-devstack.box?torrent). Once downloaded, you can add the box using 'vagrant box add (path-to-box-file) (box-name)'. The 'box-name' needs to be configured so that the vagrant file will pick up the correct box when it runs. You can find the correct box name by starting 'vagrant up' and stopping it before it starts downloading the box directly. 
+    
+            $ vagrant up
+            Bringing machine 'default' up with 'virtualbox' provider...
+            ==> default: Box 'cypress-devstack' could not be found. Attempting to find and install...
+                default: Box Provider: virtualbox
+                default: Box Version: >= 0
+            ==> default: Adding box 'cypress-devstack' (v0) for provider: virtualbox
+                default: Downloading: http://files.edx.org/vagrant-images/cypress-devstack.box
+                default: Progress: 0% (Rate: 0/s, Estimated time remaining: --:--:--)
 
-    * After the VM is booted up, it mounts the shared folders so they can be accessed by both your host system and the virtual system. When it gets to this point it may ask for your password on the host system.
+
+        See where it says Adding box 'cypress-devstack' in that output? That indicates that the name of the box is cypress-devstack.
+
+        After you have added the box using the correct box name, when you run 'vagrant up' it should discover the box that you downloaded via torrent and not try to download it on its own. 
+
+* After the VM is booted up, it mounts the shared folders so they can be accessed by both your host system and the virtual system. When it gets to this point it may ask for your password on the host system.
 
             [default] Exporting NFS shared folders...
             Preparing to edit /etc/exports. Administrator privileges will be required...
