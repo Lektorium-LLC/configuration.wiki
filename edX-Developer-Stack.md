@@ -43,6 +43,8 @@ The *devstack* configuration has the following components:
 
 *For comparison, look at the [Full Stack](https://github.com/edx/configuration/wiki/edX-Full-Stack) page.*
 
+**NOTE**: More documentation about installing devstack is available here: https://openedx.atlassian.net/wiki/display/OPEN/Installing+Open+edX
+
 # Pre-Requisites
 
 Before installing and using the edX Developer Stack, you should:
