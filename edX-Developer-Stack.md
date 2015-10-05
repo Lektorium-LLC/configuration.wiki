@@ -277,6 +277,8 @@ Logs for the running applications can be found in various application specific f
 
 # Troubleshooting / Issues / Workarounds
 
+If you can't find the solution to your problem here, there is more documentation on the [Open Source Project Page](https://openedx.atlassian.net/wiki/display/OPEN/Installing+Open+edX) and [ReadTheDocs](http://edx.readthedocs.org/projects/edx-installing-configuring-and-running/en/named-release-cypress/)
+
 ## Provisioning Issues
 
 #### edx-platform checkout failure
