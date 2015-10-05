@@ -435,7 +435,7 @@ vagrant ssh
 sudo rm /edx/var/mongo/mongodb/mongod.lock
 sudo mongod -repair --config /etc/mongod.conf
 sudo chown -R mongodb:mongodb /edx/var/mongo/.
-sudo /etc/init.d/mongod start
+sudo service mongod start
 ```
 
 If using a pre-lavash version of devstack, do this instead:
@@ -445,7 +445,7 @@ vagrant ssh
 sudo rm /edx/var/mongo/mongodb/mongod.lock
 sudo mongod -repair --config /etc/mongodb.conf
 sudo chown -R mongodb:mongodb /edx/var/mongo/mongo/.
-sudo start mongodb
+sudo service mongod start
 ```  
 
 * If you see a database error something like this when running the server:
