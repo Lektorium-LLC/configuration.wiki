@@ -14,7 +14,6 @@
   - [Logs](#logs)
 - [Troubleshooting / Issues / Workarounds](#troubleshooting--issues--workarounds)
   - [Provisioning Issues](#provisioning-issues)
-      - [freetype](#freetype)
       - [edx-platform checkout failure](#edx-platform-checkout-failure)
   - [VirtualBox 4.3.10 NFS Mounts](#virtualbox-4310-nfs-mounts)
   - [General tips](#general-tips)
@@ -266,20 +265,6 @@ Logs for the running applications can be found in various application specific f
 # Troubleshooting / Issues / Workarounds
 
 ## Provisioning Issues
-
-#### freetype
-
-*TEMPORARY FIX:* You may get an error in provisioning:
-```
-The following required packages can not be built: freetype
-```
-To fix this:
-```
-vagrant ssh
-sudo apt-get install libfreetype6-dev
-exit
-vagrant reload --provision
-```
 
 #### edx-platform checkout failure
 
