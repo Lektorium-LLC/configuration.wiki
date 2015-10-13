@@ -33,6 +33,8 @@ Similar to devstack, adding the new role to a sandbox requires updating a couple
 1. Add the role to `playbooks/edx-east/edx_continuous_integration.yml`.
 2. Add the role, and set the IDA's `URL_ROOT` and `SOCIAL_AUTH_REDIRECT_IS_HTTPS` variables in `util/jenkins/ansible-provision.sh`.
 
+You must also create a corresponding playbook in `playbooks/edx-east`.
+
 These changes can be tested by provisioning a sandbox as you would normally, but changing the configuration_version to your branch with these changes. *Make sure you test with server_type set to both full_edx_installation and full_edx_installtion_from_scratch.* Once your changes are tested, reviewed, and merged, coordinate with DevOps to create a new base AMI.
 
 An example of the changes made for the programs service can be seen in [edx/configuration#2321](https://github.com/edx/configuration/pull/2321).
