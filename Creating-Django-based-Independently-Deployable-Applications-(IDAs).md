@@ -12,7 +12,7 @@ The template will generate the bulk of the role, but there are still a few items
 Additionally, a few dependent roles must be updated if your IDA requires specific functionality.
 
 * OAuth 2.0/OpenID Connect (OIDC) support requires updating the `oauth_client_setup` role and playbook to create an OAuth client for your IDA.
-* Database support requires updating `edx_local` to create a database and user.
+* Database support requires updating `edxlocal` to create a database and user.
 * Devstack/sandbox support requires updating `localdev` to to create a service user.
 
 For a complete example of this configuration, see the [commit that created the programs service configuration](https://github.com/edx/configuration/commit/7c49b8f81d11b71013115c376d1ef7082f3fba48).
