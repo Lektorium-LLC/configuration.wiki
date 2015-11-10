@@ -28,13 +28,22 @@ Once these changes are made you can test them by creating a new devstack box fro
 An example of the changes made for the programs service can be seen in [edx/configuration#2320](https://github.com/edx/configuration/pull/2320).
 
 # Sandboxes
-Similar to devstack, adding the new role to a sandbox requires updating a couple items:
+Adding a new role to sandboxes requires updating the continuous integration playbook (so that all configuration changes are tested), setting up DNS, and updating the script used by Jenkins to provision new sandboxes.
 
-1. Add the role to `playbooks/edx-east/edx_continuous_integration.yml`.
-2. Add the role, and set the IDA's `URL_ROOT` and `SOCIAL_AUTH_REDIRECT_IS_HTTPS` variables in `util/jenkins/ansible-provision.sh`.
+## Continuous Integration
+1. Add the new role to the list of roles in `playbooks/edx-east/edx_continuous_integration.yml`.
+2. Create a new playbook in `playbooks/edx-east` similar to that of `playbooks/ecommerce.yml`.
 
-You must also create a corresponding playbook in `playbooks/edx-east`.
+## DNS
+1. Find the `Add DNS names for services` task in `/playbooks/roles/launch_ec2/tasks/main.yml`.
+2. Add your service's name to the list at the end of the task. This will create a DNS entry of the format `<service-name>-<username>.sandbox.edx.org` (e.g. `ecommerce-clintonb.sandbox.edx.org`).
 
-These changes can be tested by provisioning a sandbox as you would normally, but changing the configuration_version to your branch with these changes. *Make sure you test with server_type set to both full_edx_installation and full_edx_installtion_from_scratch.* Once your changes are tested, reviewed, and merged, coordinate with DevOps to create a new base AMI.
+# Ansible Provision
+Jenkins uses the script `util/jenkins/ansible-provision.sh` to provision new sandboxes. You'll need to add a few overrides so the sandbox behaves as expected.
+
+1. Add overrides for the nginx ports and version—`<ROLE>_NGINX_PORT`, `<ROLE>_SSL_NGINX_PORT`, `<ROLE>_VERSION`. The ports should be 80 and 443 for SSL. Search for `ECOMMERCE_NGINX_PORT` for an example.
+2. In the `$edx_internal` overrides section, add the role's `URL_ROOT` and `SOCIAL_AUTH_REDIRECT_IS_HTTPS` variables in `util/jenkins/ansible-provision.sh`. Search for `ECOMMERCE_ECOMMERCE_URL_ROOT` for an example.
+
+These changes can be tested by provisioning a sandbox as you would normally, but changing the configuration_version to your branch with these changes. *Make sure you test with server_type set to both full_edx_installation and full_edx_installation_from_scratch.* Once your changes are tested, reviewed, and merged, coordinate with DevOps to create a new base AMI.
 
 An example of the changes made for the programs service can be seen in [edx/configuration#2321](https://github.com/edx/configuration/pull/2321).
