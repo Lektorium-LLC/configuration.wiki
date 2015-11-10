@@ -32,6 +32,9 @@ running on a single server
 
 *For the production stack configurations see [edX-Managing-the-Full-Stack](https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack) for how to manage and update the server once it is running*
 
+## Issues/Bugs
+
+* Please report any technical problems in [JIRA] (https://openedx.atlassian.net/). Prior to filling an issue/report, make sure to take a look at how best to [file a quality bug report.](https://openedx.atlassian.net/wiki/display/SUST/How+to+File+a+Quality+Bug+Report)
 
 ## Where to get more info
 
