@@ -36,8 +36,7 @@ running on a single server
 ## Where to get more info
 
 * The Mailing list [openedx-ops](http://groups.google.com/forum/#!forum/openedx-ops) on googlegroups.
-* The IRC is '#edx-code' on freenode.
-
+* Chat with us on the [#edx-code IRC channel on the Freenode network](webchat.freenode.net/?channels=#edx-code). If you're unfamiliar with IRC, [we have some documentation for how to use it](https://openedx.atlassian.net/wiki/display/OPEN/IRC).
 
 # Other links
 * [Stanford notes](https://github.com/edx/configuration/wiki/Stanford-Notes)
