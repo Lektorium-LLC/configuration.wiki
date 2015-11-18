@@ -322,13 +322,19 @@ stdin: is not a tty
 
 ## VirtualBox 4.3.10 NFS Mounts
 
-* If you get the following error and you think you may have __EVER__ run `vagrant up` with a VPN running:
+* If you get the following error:
 
     ```
     mount.nfs: mount to NFS server '192.168.33.1:/path/to/edx-platform' failed: timed out, giving up
     ```
 
-  then you can fix it with these steps:
+  This can be caused by a few issues:
+  * your development directory is in a FUSE mounted directory on Linux
+  * conflict with a VPN
+
+  Some Linux-based NFS servers do not support shares inside a FUSE mounted directory.  The easiest fix is to move your development directory somewhere else.
+
+  You can fix the VPN conflict with these steps:
   * Stop your VPN
   * `vagrant halt`
   * Open the VirtualBox GUI app, go to Preferences > Network > Host-Only Networks. Remove all of them.
