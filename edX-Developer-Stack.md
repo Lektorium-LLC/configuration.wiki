@@ -57,13 +57,16 @@ Before installing and using the edX Developer Stack, you should:
 
 * Install the latest [VirtualBox](https://www.virtualbox.org/wiki/Downloads) >= 4.3.12  
 * Install the latest [Vagrant](https://github.com/edx/configuration/wiki/Installing-Vagrant) >= 1.6.5 
+* Decide what version of Open edX you want to run:
+  * The latest stable named release is Cypress. To use it, run this command:
+     export OPENEDX_RELEASE="named-release/cypress"
+  * To use the tip of master (probably unstable), you can omit exporting OPENEDX_RELEASE        
 * Download the Vagrantfile and create the Vagrant instance:
     
         mkdir devstack
         cd devstack
         curl -L https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/devstack/Vagrantfile > Vagrantfile
         vagrant plugin install vagrant-vbguest
-        export OPENEDX_RELEASE="named-release/cypress"   # Or a different release if you know the name.
         vagrant up
 
     * The first time you create the virtual machine (VM) instance, Vagrant will download the base box, which is about 4GB. If you destroy and recreate the VM, Vagrant will re-use the box it downloaded.
