@@ -60,7 +60,7 @@ Before installing and using the edX Developer Stack, you should:
 * Decide what version of Open edX you want to run.  The OPENEDX_RELEASE environment variable will determine what versions of the GitHub repos you'll get.
   * The latest stable named release is Cypress. To use it, run this command:<br/>
      `export OPENEDX_RELEASE="named-release/cypress"`
-  * To use the tip of master (probably unstable), you can omit exporting OPENEDX_RELEASE at all.
+  * To use the latest release (not documented or used widely), you can omit exporting OPENEDX_RELEASE at all.
 * Download the Vagrantfile and create the Vagrant instance:
     
         mkdir devstack
