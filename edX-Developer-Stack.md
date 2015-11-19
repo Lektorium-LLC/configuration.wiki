@@ -58,7 +58,7 @@ Before installing and using the edX Developer Stack, you should:
 * Install the latest [VirtualBox](https://www.virtualbox.org/wiki/Downloads) >= 4.3.12  
 * Install the latest [Vagrant](https://github.com/edx/configuration/wiki/Installing-Vagrant) >= 1.6.5 
 * Decide what version of Open edX you want to run.  The OPENEDX_RELEASE environment variable will determine what versions of the GitHub repos you'll get.
-  * The latest stable named release is Cypress. To use it, run this command:
+  * The latest stable named release is Cypress. To use it, run this command:<br/>
      `export OPENEDX_RELEASE="named-release/cypress"`
   * To use the tip of master (probably unstable), you can omit exporting OPENEDX_RELEASE at all.
 * Download the Vagrantfile and create the Vagrant instance:
