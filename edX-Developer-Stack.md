@@ -63,6 +63,7 @@ Before installing and using the edX Developer Stack, you should:
         cd devstack
         curl -L https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/devstack/Vagrantfile > Vagrantfile
         vagrant plugin install vagrant-vbguest
+        export OPENEDX_RELEASE="named-release/cypress"   # Or a different release if you know the name.
         vagrant up
 
     * The first time you create the virtual machine (VM) instance, Vagrant will download the base box, which is about 4GB. If you destroy and recreate the VM, Vagrant will re-use the box it downloaded.
