@@ -3,7 +3,7 @@ The configuration repo includes a playbook for generating a new role for Django-
 A new IDA role can be created by running the command below. Remember to replace `<role-name>` with your service's name, and `<port>` with your selected 3-digit port suffix.
 
 ```bash
-ansible-playbook playbooks/create_django_ida.yml -i "localhost," -c local -e role_name=<role-name> -e port=<port>
+ansible-playbook playbooks/create_django_ida.yml -i "localhost," -c local -e role_name=<role-name> -e port_suffix=<port>
 ```
 
 # Devstack
