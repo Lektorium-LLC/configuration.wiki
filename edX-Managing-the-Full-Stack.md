@@ -52,7 +52,7 @@ _login to the server and change to the `/edx/app/edxapp/edx-platform` directory 
   sudo su edxapp -s /bin/bash
   cd ~
   source edxapp_env
-  python /edx/app/edxapp/edx-platform/manage.py {lms/cms} syncdb --migrate --settings=aws
+  python /edx/app/edxapp/edx-platform/manage.py {lms/cms} syncdb --settings=aws
   ```
 
 * **delete course** - `sudo -u www-data /edx/bin/python.edxapp ./manage.py cms --settings=aws delete_course Organization/CourseNumber/CourseRun commit`
