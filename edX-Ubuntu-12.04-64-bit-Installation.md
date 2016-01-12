@@ -40,16 +40,16 @@ sudo apt-get upgrade -y
 sudo reboot
    ```
 
-* One step installation
+* Automated installation
 
-   Please read the contents of the script before running this to ensure you are aware of everything it will do; it is quite extensive.  The script requires that the running user can run commands as root via sudo.
+   You will run two scripts to accomplish the installation.  Please read the contents of the scripts before running this to ensure you are aware of everything they will do: they are quite extensive.  The scripts require that the running user can run commands as root via sudo.
 
    ```
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ansible-bootstrap.sh -O - | bash
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
    ```
 
-   If you want to install an [Open edX release](https://openedx.atlassian.net/wiki/display/DOC/Open+edX+Releases), such as Cypress, just set the `OPENEDX_RELEASE` variable before running the script. For example:
+   If you want to install an [Open edX release](https://openedx.atlassian.net/wiki/display/DOC/Open+edX+Releases), such as Cypress, just set the `OPENEDX_RELEASE` variable before running the scripts. For example:
 
    ```
 export OPENEDX_RELEASE=named-release/cypress
