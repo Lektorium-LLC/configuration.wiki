@@ -44,9 +44,9 @@ sudo reboot
 
    Please read the contents of the script before running this to ensure you are aware of everything it will do; it is quite extensive.  The script requires that the running user can run commands as root via sudo.
 
-   ```
+```
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
-    ```
+```
 
    If you want to install an [Open edX release](https://openedx.atlassian.net/wiki/display/DOC/Open+edX+Releases), such as Cypress, just set the `OPENEDX_RELEASE` variable before running the script. For example:
 
