@@ -7,7 +7,7 @@ The following server requirements will be fine for supporting hundreds of regist
 _Note: This will runs mysql, memcache, mongo, and all of the edX services (lms, studio, forums, ora/discern) on a single server.  In production configurations we recommend that these services run on different servers and that a load balancer is added for redundancy.  Setting up production configurations is beyond the scope of this wiki page._
 
 * **Ubuntu 12.04 amd64**  (oraclejdk required)
-* **Minimum 2GB of memory, 4GB recommended for production servers** (with only 2GB some swap space is required, at least during installation)
+* **Minimum 4GB of memory**
 * **At least one 2.00GHz CPU or EC2 compute unit**
 * **Minimum 25GB of free disk, 50GB recommended for production servers**
 
