@@ -45,7 +45,7 @@ sudo reboot
    You will run two scripts to accomplish the installation.  Please read the contents of the scripts before running this to ensure you are aware of everything they will do: they are quite extensive.  The scripts require that the running user can run commands as root via sudo.
 
    ```
-wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ansible-bootstrap.sh -O - | bash
+wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ansible-bootstrap.sh -O - | sudo bash
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
    ```
 
@@ -53,7 +53,7 @@ wget https://raw.githubusercontent.com/edx/configuration/master/util/install/san
 
    ```
 export OPENEDX_RELEASE=named-release/cypress
-wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/ansible-bootstrap.sh -O - | bash
+wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/ansible-bootstrap.sh -O - | sudo bash
 wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
    ```
 
