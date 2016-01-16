@@ -3,6 +3,7 @@ We're using Open edX on Ubuntu14.04, so we played a lot with different issues, h
 ## Mongo installation issiue:
 **Error:**
 Failed global initialization: BadValue Invalid or no user locale set. Please ensure LANG and/or LC_* environment variables are set correctly.
+
 **Solution:** reconfigure locales
 edit _/etc/default/locale_ and set:
 `LANG="en_US.UTF-8"
