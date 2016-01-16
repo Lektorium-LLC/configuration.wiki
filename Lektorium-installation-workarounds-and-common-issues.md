@@ -1,10 +1,13 @@
 We're using Open edX on Ubuntu14.04, so we played a lot with different issues, here are solutions for some of them.
 
 ### Mongo installation issiue:
-**Error:**
-Failed global initialization: BadValue Invalid or no user locale set. Please ensure LANG and/or LC_* environment variables are set correctly.
+**Error**
 
-**Solution:** reconfigure locales
+    Failed global initialization: BadValue Invalid or no user locale set. Please ensure LANG and/or LC_* environment variables are set correctly.
+
+**Solution**
+
+Reconfigure locales:
 
 edit _/etc/default/locale_ and set:
 
@@ -15,10 +18,15 @@ edit _/etc/default/locale_ and set:
 then run:
 
     $ sudo locale-gen "en_US.UTF-8"
-    Generating locales...
-      en_US.UTF-8... done
-    Generation complete.
     $ sudo dpkg-reconfigure locales
-    Generating locales...
-      en_US.UTF-8... up-to-date
-    Generation complete.
+
+### RabbitMQ wrong hostname
+**Error**
+
+    Error: unable to connect to node rabbit@localhost: nodedown
+
+**Solution**
+
+It seems like a hostname is configured incorrectly:
+
+check that your local hostname precedes 'localhost' in _/etc/hosts_ file.
