@@ -20,6 +20,8 @@ then run:
     $ sudo locale-gen "en_US.UTF-8"
     $ sudo dpkg-reconfigure locales
 
+Reboot and rejoice!
+
 ### RabbitMQ wrong hostname
 **Error**
 
