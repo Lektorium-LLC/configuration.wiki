@@ -13,7 +13,7 @@ edit _/etc/default/locale_ and set:
 
     LANG="en_US.UTF-8"
     LANGUAGE="en_US:en"
-    LC_ALL="en_US.UTF-8"`
+    LC_ALL="en_US.UTF-8"
 
 then run:
 
