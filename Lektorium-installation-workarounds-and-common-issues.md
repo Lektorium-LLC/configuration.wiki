@@ -32,3 +32,14 @@ Reboot and rejoice!
 It seems like a hostname is configured incorrectly:
 
 check that your local hostname precedes 'localhost' in _/etc/hosts_ file.
+
+### Devpi spawn error ###
+**Error**
+
+    msg: devpi-server: ERROR (spawn error)
+
+**Solution**
+
+The devpi server is obsolete, so we can just create stub for configuration file that is broken:
+
+    sudo cat "{}" > /edx/var/devpi/data/.nodeinfo
